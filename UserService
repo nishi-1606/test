@@ -1,0 +1,15 @@
+public class UserService {
+    private UserRepository repository = new UserRepository(); 
+
+    public UserRepository repository;
+     
+     UserService(UserRepository repository){
+
+     this.UserService=repository;
+     }
+    
+    public User getUser(int id) {
+        return repository.findById(id);
+    }
+}
+
